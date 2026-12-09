@@ -748,11 +748,13 @@ code{font:.88em var(--font-mono);padding:.1em .35em;border-radius:5px;background
     <table class="tab">
       <thead><tr><th scope="col">Modo</th><th scope="col">Ao reproduzir</th></tr></thead>
       <tbody>
-        <tr><td><strong>Uma linha por vez</strong> (o padrão)</td><td>Cada Reproduzir usa a próxima linha. Depois da última, volta à primeira.</td></tr>
+        <tr><td><strong>Uma linha por vez</strong> (o padrão)</td><td>Cada Reproduzir usa a linha 1.</td></tr>
         <tr><td><strong>Todas de uma vez</strong></td><td>Um Reproduzir roda a macro uma vez para cada linha, no lugar dos Loops.</td></tr>
       </tbody>
     </table>
-    <p><code>{rownext:coluna}</code> anda uma linha a cada uso, e <code>{datarow}</code> é o número da linha da vez. Para repetir só um trecho por linha, use o For Each Data Row.</p>
+    <p>Para começar de outra linha, clique no número dela na tabela. Vale só para o próximo Reproduzir; o seguinte volta à linha 1.</p>
+    <p><code>{rownext:coluna}</code> anda uma linha a cada uso, a partir da linha da vez. Começando de uma linha escolhida, a execução termina quando a tabela acaba.</p>
+    <p><code>{datarow}</code> é o número da linha da vez. Para repetir só um trecho por linha, use o For Each Data Row.</p>
     <p class="ex"><svg class="i" aria-hidden="true"><use href="#i-book-open"/></svg>Exemplos 17, 22 e 23.</p>
   </section>
 

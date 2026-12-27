@@ -322,13 +322,13 @@ code{font:.88em var(--font-mono);padding:.1em .35em;border-radius:5px;background
     <button class="shot-open" type="button" aria-label="Ampliar a imagem: a janela do TrueReplayer 3">
       <picture>
         <source data-tema="claro" srcset="img/tr3/abertura-claro.webp" media="(prefers-color-scheme: light)">
-        <img src="img/tr3/abertura-escuro.webp" width="2328" height="1544" fetchpriority="high" alt="A janela do TrueReplayer 3 com a macro Registrar pedido aberta: o trilho à esquerda, a biblioteca com pastas, a lista de 13 passos e o Inspector mostrando o passo Send Text selecionado.">
+        <img src="img/tr3/abertura-escuro.webp" width="2328" height="1544" fetchpriority="high" alt="A janela do TrueReplayer 3 com a macro Registrar pedido aberta: o trilho à esquerda, a biblioteca com pastas, a lista de 13 passos e o Inspector mostrando o passo Left Click selecionado.">
       </picture>
     </button>
     <span class="pin" data-m="1" style="left:2.2%;top:38.9%" aria-hidden="true">1</span>
     <span class="pin" data-m="2" style="left:13.9%;top:78.7%" aria-hidden="true">2</span>
     <span class="pin" data-m="3" style="left:47.8%;top:83.3%" aria-hidden="true">3</span>
-    <span class="pin" data-m="4" style="left:86.1%;top:58.6%" aria-hidden="true">4</span>
+    <span class="pin" data-m="4" style="left:86.1%;top:78.7%" aria-hidden="true">4</span>
   </div></div>
 </figure>
 <ol class="legend">
@@ -402,7 +402,7 @@ code{font:.88em var(--font-mono);padding:.1em .35em;border-radius:5px;background
   <section class="sec">
     <h3 id="p2-gravar">Gravar e reproduzir</h3>
     <p>Toda macro aberta tem <strong>Gravar</strong> e <strong>Reproduzir</strong> no cabeçalho. Enquanto ela grava ou roda, o botão vira <strong>Parar</strong>. A gravação entra depois do passo selecionado, ou no fim.</p>
-    <p>O ▾ ao lado de <strong>Gravar</strong> escolhe o que entra: <strong>Cliques do mouse</strong>, <strong>Rolagem do mouse</strong>, <strong>Teclado</strong> e <strong>Ações do navegador</strong>. Essa escolha vale para todas as macros.</p>
+    <p>O ▾ ao lado de <strong>Gravar</strong> escolhe o que entra: <strong>Cliques do mouse</strong>, <strong>Rolagem do mouse</strong>, <strong>Teclado</strong> e <strong>Ações do navegador</strong>. Vale para todas as macros. Arrastes e teclas mantidas ficam como foram feitos.</p>
     <p>O ▾ ao lado de <strong>Reproduzir</strong> guarda as opções desta macro:</p>
     <figure class="shot" data-shot="opcoes-execucao" style="--w:599px">
       <div class="shot-mat"><div class="shot-frame">
@@ -418,10 +418,10 @@ code{font:.88em var(--font-mono);padding:.1em .35em;border-radius:5px;background
       <thead><tr><th scope="col">Opção</th><th scope="col">O que faz</th></tr></thead>
       <tbody>
         <tr><td><strong>Loops</strong></td><td>Quantas vezes a macro repete, de 1 a 999.</td></tr>
-        <tr><td><strong>Intervalo</strong></td><td>A pausa entre uma repetição e a próxima, em ms.</td></tr>
+        <tr><td><strong>Intervalo</strong></td><td>A pausa entre as repetições, ou entre as linhas da tabela, em ms.</td></tr>
         <tr><td><strong>Variação</strong></td><td>Muda cada delay em até tantos %, para a macro parecer menos robótica.</td></tr>
         <tr><td><strong>Devolver o cursor</strong></td><td>No fim, põe o cursor onde ele estava quando a execução começou.</td></tr>
-        <tr><td><strong>Game Mode</strong></td><td>O cursor percorre um caminho até o ponto, para os jogos aceitarem o movimento.</td></tr>
+        <tr><td><strong>Game Mode</strong></td><td>O cursor percorre um caminho até o ponto, e cada toque dura uns 40 ms, para os jogos aceitarem.</td></tr>
       </tbody>
     </table>
     <p>Uma opção em <strong>Padrão</strong> segue o valor de <strong>Configurações</strong>. O que você muda aqui vale só para esta macro.</p>
@@ -436,7 +436,7 @@ code{font:.88em var(--font-mono);padding:.1em .35em;border-radius:5px;background
         <button class="shot-open" type="button" aria-label="Ampliar a imagem: o menu Novo passo">
           <picture>
             <source data-tema="claro" srcset="img/tr3/novo-passo-claro.webp" media="(prefers-color-scheme: light)">
-            <img src="img/tr3/novo-passo-escuro.webp" width="1132" height="1018" loading="lazy" alt="O menu Novo passo: os grupos à esquerda e, no grupo Entrada, os passos Click, Key, Text e Scroll, cada um com uma frase do que faz.">
+            <img src="img/tr3/novo-passo-escuro.webp" width="1132" height="1018" loading="lazy" alt="O menu Novo passo: os grupos à esquerda e, no grupo Entrada, os passos Click, Cursor, Key, Text, Scroll e Move Mouse, cada um com uma frase do que faz.">
           </picture>
         </button>
       </div></div>
@@ -446,14 +446,15 @@ code{font:.88em var(--font-mono);padding:.1em .35em;border-radius:5px;background
       <li>Clique em <strong>Novo passo</strong>.</li>
       <li>Escolha o grupo e o passo, ou pesquise pelo nome, e aperte <kbd>Enter</kbd>.</li>
     </ol>
-    <p>Os botões <strong>Click</strong>, <strong>Key</strong> e <strong>Text</strong>, ao lado, adicionam esses três passos sem abrir o menu.</p>
+    <p>Os botões <strong>Click</strong>, <strong>Cursor</strong>, <strong>Key</strong> e <strong>Text</strong>, ao lado, adicionam esses passos sem abrir o menu. O Click pede o ponto na tela; o Cursor clica onde o mouse estiver.</p>
+    <p><strong>Mostrar na tela</strong>, no Inspector, marca onde o passo cai. Um triângulo na linha avisa que falta algo no passo, e a dica diz o quê.</p>
     <p>O botão direito num passo abre o menu dele. <strong>Pular</strong> mantém o passo na lista, mas fora da execução.</p>
     <figure class="shot" data-shot="menu-passo" style="--w:566px">
       <div class="shot-mat"><div class="shot-frame">
         <button class="shot-open" type="button" aria-label="Ampliar a imagem: o menu de um passo">
           <picture>
             <source data-tema="claro" srcset="img/tr3/menu-passo-claro.webp" media="(prefers-color-scheme: light)">
-            <img src="img/tr3/menu-passo-escuro.webp" width="1132" height="774" loading="lazy" alt="O menu do botão direito num passo Left Click: Editar, Escolher na tela, Alterar tipo de clique, Duplicar, Copiar, Colar abaixo, Pular, Converter, Mais e Excluir.">
+            <img src="img/tr3/menu-passo-escuro.webp" width="1132" height="832" loading="lazy" alt="O menu do botão direito num passo Left Click: Editar, Escolher na tela, Alterar tipo de clique, Duplicar, Copiar, Colar abaixo, Pular, Repetir para cada linha da tabela, Converter, Mais e Excluir.">
           </picture>
         </button>
       </div></div>
@@ -512,8 +513,8 @@ code{font:.88em var(--font-mono);padding:.1em .35em;border-radius:5px;background
         </div></div>
       </figure>
     </div>
-    <p>O interruptor <strong>Atalhos ativados</strong>, na barra de status, pausa de uma vez as hotkeys e as hotstrings das macros, os Key Remaps e as hotkeys de gravar, reproduzir e copiar.</p>
-    <div class="note"><p><b>Bom saber:</b> uma macro com janela-alvo só dispara com aquela janela na frente, a menos que <strong>Trazer para a frente</strong>, na <strong>Janela-alvo</strong>, esteja ligado.</p></div>
+    <p>O interruptor <strong>Atalhos ativados</strong>, na barra de status, pausa as hotkeys das macros e dos decks, as hotstrings, os Key Remaps, as teclas do Teclado e as hotkeys de gravar, reproduzir e copiar.</p>
+    <div class="note"><p><b>Bom saber:</b> uma macro com janela-alvo só dispara com aquela janela na frente, a menos que <strong>Trazer para a frente</strong>, na <strong>Janela-alvo</strong>, esteja ligado. Para parar, a hotkey vale com qualquer janela.</p></div>
   </section>
 
   <section class="sec">
@@ -526,7 +527,7 @@ code{font:.88em var(--font-mono);padding:.1em .35em;border-radius:5px;background
         <li>Na busca, digite parte do nome, ou <code>#</code> e uma tag.</li>
         <li>O botão direito numa macro abre o menu dela: <strong>Renomear…</strong>, <strong>Duplicar</strong>, <strong>Exportar…</strong>, <strong>Desativar</strong>, <strong>Excluir macro…</strong> e outros.</li>
         <li>Arraste uma macro para a lista de passos de outra: ali entra um passo Run Macro, que roda a primeira.</li>
-        <li>Numa janela estreita, ou com o editor expandido, a biblioteca se esconde. <strong>Macros</strong>, no trilho, a abre por cima dos passos.</li>
+        <li>Numa janela estreita, ou com um Send Text em tela cheia, a biblioteca se esconde. <strong>Macros</strong>, no trilho, a abre por cima.</li>
         <li><strong>Importar macros…</strong> e <strong>Exportar macros…</strong>, no ⋯ ao lado de <strong>Novo</strong>, trocam arquivos <code>.trprofile</code>.</li>
       </ul>
       <figure class="shot" data-shot="biblioteca" style="--w:260px">
@@ -544,7 +545,7 @@ code{font:.88em var(--font-mono);padding:.1em .35em;border-radius:5px;background
 
   <section class="sec">
     <h3 id="p2-game-mode">Game Mode</h3>
-    <p>Alguns jogos ignoram o cursor que salta direto para o ponto. Com <strong>Game Mode</strong>, o cursor percorre um caminho até lá, e o jogo aceita o movimento.</p>
+    <p>Alguns jogos ignoram o cursor que salta direto para o ponto e os toques rápidos demais. Com <strong>Game Mode</strong>, o cursor percorre um caminho até lá, e cada toque dura uns 40 ms.</p>
     <ol class="steps">
       <li>No ▾ ao lado de <strong>Reproduzir</strong>, mude <strong>Game Mode</strong> para <strong>Ativado</strong>.</li>
       <li>Se o jogo errar o clique, desative <strong>Aproximação rápida</strong>, logo abaixo.</li>
@@ -562,10 +563,12 @@ code{font:.88em var(--font-mono);padding:.1em .35em;border-radius:5px;background
     <table class="tab">
       <thead><tr><th scope="col">Passo</th><th scope="col">O que faz</th></tr></thead>
       <tbody>
-        <tr><td><strong>Click</strong></td><td>Clica num ponto ou no cursor. Também segura e arrasta.</td></tr>
+        <tr><td><strong>Click</strong></td><td>Clica num ponto, que você escolhe na tela ao inserir o passo. Também segura e arrasta.</td></tr>
+        <tr><td><strong>Cursor</strong></td><td>Clica onde o mouse estiver, sem coordenadas.</td></tr>
         <tr><td><strong>Key</strong></td><td>Aperta ou segura uma tecla ou combinação.</td></tr>
         <tr><td><strong>Text</strong></td><td>Digita ou cola um texto, com tokens.</td></tr>
-        <tr><td><strong>Scroll</strong></td><td>Gira a roda do mouse para cima ou para baixo.</td></tr>
+        <tr><td><strong>Scroll</strong></td><td>Gira a roda do mouse para cima ou para baixo, onde o mouse estiver ou num ponto.</td></tr>
+        <tr><td><strong>Move Mouse</strong></td><td>Leva o mouse até um ponto, sem clicar.</td></tr>
       </tbody>
     </table>
   </section>
@@ -573,28 +576,24 @@ code{font:.88em var(--font-mono);padding:.1em .35em;border-radius:5px;background
   <section class="sec">
     <h3 id="p3-tokens">Texto com tokens</h3>
     <p>Um token é um código entre chaves que vira texto na hora em que a macro roda. <code>{date}</code> vira a data de hoje.</p>
-    <div class="lado">
-      <div>
-        <ol class="steps">
-          <li>No editor do passo Text (na lista, Send Text), digite <code>{</code> onde o token vai entrar.</li>
-          <li>Escolha o token na lista e aperte <kbd>Enter</kbd>.</li>
-          <li>O token vira uma etiqueta colorida. Clique nela para mudar os detalhes.</li>
-        </ol>
-        <p>As opções no topo do editor escolhem a formatação: <strong>Formatado</strong> para Gmail e Word, <strong>Markdown</strong> para WhatsApp, <strong>Discord</strong> para o Discord e <strong>Simples</strong> para texto puro.</p>
-        <p><strong>Entrega</strong> escolhe como o texto sai. <strong>Colar</strong> passa pelo clipboard e o devolve como estava. <strong>Digitar</strong> vai tecla a tecla, para apps que ignoram o <kbd>Ctrl</kbd><span class="k">+</span><kbd>V</kbd>.</p>
-        <p><strong>Expandir editor</strong>, no topo do Inspector, abre espaço para os tokens, os snippets e os emoji. Nele, <strong>Prévia</strong> mostra o texto com os valores de hoje.</p>
-      </div>
-      <figure class="shot" data-shot="tokens" style="--w:324px">
-        <div class="shot-mat"><div class="shot-frame">
-          <button class="shot-open" type="button" aria-label="Ampliar a imagem: a lista de tokens">
-            <picture>
-              <source data-tema="claro" srcset="img/tr3/tokens-claro.webp" media="(prefers-color-scheme: light)">
-              <img src="img/tr3/tokens-escuro.webp" width="648" height="942" loading="lazy" alt="O editor de um passo Send Text com a chave { digitada e a lista de tokens aberta: Enter, Tab, Delay, Space e outras teclas.">
-            </picture>
-          </button>
-        </div></div>
-      </figure>
-    </div>
+    <ol class="steps">
+      <li>No editor do passo Text (na lista, Send Text), digite <code>{</code> onde o token vai entrar.</li>
+      <li>Escolha o token na lista e aperte <kbd>Enter</kbd>. Digite parte do nome para achar uma coluna da tabela, uma variável ou um slot.</li>
+      <li>O token vira uma etiqueta colorida. Clique nela para mudar os detalhes.</li>
+    </ol>
+    <p>As opções no topo do editor escolhem a formatação: <strong>Formatado</strong> para Gmail e Word, <strong>Markdown</strong> para WhatsApp, <strong>Discord</strong> para o Discord e <strong>Simples</strong> para texto puro.</p>
+    <p><strong>Entrega</strong> escolhe como o texto sai. <strong>Colar</strong> passa pelo clipboard e o devolve como estava. <strong>Digitar</strong> vai tecla a tecla, para apps que ignoram o <kbd>Ctrl</kbd><span class="k">+</span><kbd>V</kbd>.</p>
+    <p>O Send Text abre em tela cheia, com os tokens, os snippets e os emoji. <strong>Ver a lista</strong> mostra os passos ao lado. <strong>Prévia</strong> mostra o texto com os valores de hoje.</p>
+    <figure class="shot" data-shot="tokens" style="--w:1114px">
+      <div class="shot-mat"><div class="shot-frame">
+        <button class="shot-open" type="button" aria-label="Ampliar a imagem: o Send Text em tela cheia">
+          <picture>
+            <source data-tema="claro" srcset="img/tr3/tokens-claro.webp" media="(prefers-color-scheme: light)">
+            <img src="img/tr3/tokens-escuro.webp" width="2228" height="1314" loading="lazy" alt="O Send Text em tela cheia: a formatação no topo, o texto com a chave { digitada e a lista de tokens aberta, a Entrega e as Notas embaixo e, à direita, os Tokens, os Snippets e os Emoji.">
+          </picture>
+        </button>
+      </div></div>
+    </figure>
     <table class="tab">
       <thead><tr><th scope="col">Token</th><th scope="col">Vira</th></tr></thead>
       <tbody>
@@ -755,7 +754,7 @@ code{font:.88em var(--font-mono);padding:.1em .35em;border-radius:5px;background
       </tbody>
     </table>
     <p>Para começar de outra linha, clique no número dela na tabela. Vale só para o próximo Reproduzir; o seguinte volta à linha 1.</p>
-    <p><code>{rownext:coluna}</code> anda uma linha a cada uso, a partir da linha da vez. Começando de uma linha escolhida, a execução termina quando a tabela acaba.</p>
+    <p><code>{rownext:coluna}</code> anda uma linha a cada uso, a partir da linha da vez. Quando a tabela acaba, a execução termina.</p>
     <p><code>{datarow}</code> é o número da linha da vez. Para repetir só um trecho por linha, use o For Each Data Row.</p>
     <p class="ex"><svg class="i" aria-hidden="true"><use href="#i-book-open"/></svg>Exemplos 17, 22 e 23.</p>
   </section>
@@ -770,7 +769,7 @@ code{font:.88em var(--font-mono);padding:.1em .35em;border-radius:5px;background
         <tr><td><strong>Return</strong></td><td>Encerra só esta volta. As outras voltas e as linhas da tabela ainda rodam.</td></tr>
       </tbody>
     </table>
-    <p>Quando algo falha, o <strong>Run Report</strong>, embaixo da lista, mostra o passo e o motivo.</p>
+    <p>Quando algo falha, o <strong>Run Report</strong>, embaixo da lista, mostra o passo e o motivo. Ele também diz o que cada If comparou.</p>
     <figure class="shot" data-shot="run-report" style="--w:566px">
       <div class="shot-mat"><div class="shot-frame">
         <button class="shot-open" type="button" aria-label="Ampliar a imagem: o Run Report">
@@ -824,6 +823,7 @@ code{font:.88em var(--font-mono);padding:.1em .35em;border-radius:5px;background
       </tbody>
     </table>
     <p>A <strong>Janela-alvo</strong>, nas configurações da macro, prende a macro a uma janela. Com <strong>Coordenadas relativas</strong>, os cliques contam a partir do canto dela e acertam mesmo se a janela mudar de lugar.</p>
+    <p><strong>Testar</strong>, ali, mostra a janela aberta que a macro usaria agora.</p>
     <p class="ex"><svg class="i" aria-hidden="true"><use href="#i-book-open"/></svg>Todos os exemplos usam o Activate Window. O 18 roda o 18b com o Run Macro.</p>
   </section>
 
@@ -835,7 +835,7 @@ code{font:.88em var(--font-mono);padding:.1em .35em;border-radius:5px;background
         <ol class="steps">
           <li>Clique em <strong>Extensão desconectada</strong>, na barra de status.</li>
           <li>Siga os passos de <strong>Extensão do navegador</strong>, em <strong>Configurações</strong>.</li>
-          <li>Num passo do Navegador, use <strong>Escolher elemento</strong> para pegar o seletor na página.</li>
+          <li>Num passo do Navegador, use <strong>Escolher elemento</strong> para pegar o seletor na página. Tokens valem no seletor e no endereço.</li>
         </ol>
         <table class="tab">
           <thead><tr><th scope="col">Passo</th><th scope="col">O que faz</th></tr></thead>
@@ -855,7 +855,7 @@ code{font:.88em var(--font-mono);padding:.1em .35em;border-radius:5px;background
           <button class="shot-open" type="button" aria-label="Ampliar a imagem: um passo Wait Element">
             <picture>
               <source data-tema="claro" srcset="img/tr3/navegador-claro.webp" media="(prefers-color-scheme: light)">
-              <img src="img/tr3/navegador-escuro.webp" width="648" height="1338" loading="lazy" alt="Um passo Wait Element no Inspector, com o seletor CSS do elemento e a espera até ele aparecer.">
+              <img src="img/tr3/navegador-escuro.webp" width="648" height="1406" loading="lazy" alt="Um passo Wait Element no Inspector, com o seletor CSS do elemento e a espera até ele aparecer.">
             </picture>
           </button>
         </div></div>
@@ -989,6 +989,7 @@ code{font:.88em var(--font-mono);padding:.1em .35em;border-radius:5px;background
   <p><strong>Usar</strong> liga e desliga o jogo. O ⋯ do jogo, ou o clique direito nele na lista, tem <strong>Renomear</strong>, <strong>Adicionar outro .exe</strong>, <strong>Travar neste jogo</strong>, <strong>Importar…</strong> e <strong>Excluir</strong>.</p>
   <p>Para mudar a ordem dos jogos, arraste um jogo na lista ou aperte <kbd>Alt</kbd><span class="k">+</span><kbd>↑</kbd> e <kbd>Alt</kbd><span class="k">+</span><kbd>↓</kbd> nele.</p>
   <p>Travado, o jogo vale com qualquer janela na frente, menos a do app, até você destravar ou fechar o app. <strong>Exportar</strong> grava o jogo e as macros que ele usa num arquivo só.</p>
+  <p>Numa macro, cada toque dura uns 40 ms, para o jogo ver. Para um autoclique no ritmo máximo, desative o <strong>Game Mode</strong> na macro.</p>
   <p>Uma tecla sem função no jogo segue os Key Remaps. Uma tecla com função ganha do remap enquanto o jogo está na frente.</p>
 </section>
 
@@ -1000,17 +1001,17 @@ code{font:.88em var(--font-mono);padding:.1em .35em;border-radius:5px;background
       <button class="shot-open" type="button" aria-label="Ampliar a imagem: a página Key Remaps">
         <picture>
           <source data-tema="claro" srcset="img/tr3/remaps-claro.webp" media="(prefers-color-scheme: light)">
-          <img src="img/tr3/remaps-escuro.webp" width="2228" height="648" loading="lazy" alt="A página Key Remaps com três remaps: Caps vira Esc só no app jogo, e F1 e Ins não fazem nada só no app planilha.">
+          <img src="img/tr3/remaps-escuro.webp" width="2228" height="706" loading="lazy" alt="A página Key Remaps com três remaps: Caps vira Esc só no app jogo, e F1 e Ins não fazem nada só no app planilha.">
         </picture>
       </button>
     </div></div>
   </figure>
   <ol class="steps">
     <li>Em <strong>Key Remaps</strong>, clique em <strong>Novo remap</strong>.</li>
-    <li>Em <strong>Ao apertar</strong>, aperte a tecla. Em <strong>Faz</strong>, escolha <strong>Outra tecla</strong>, <strong>Mouse</strong> ou <strong>Nada</strong>.</li>
+    <li>Em <strong>Ao apertar</strong>, clique no campo e aperte a tecla ou um botão lateral do mouse. Em <strong>Faz</strong>, escolha <strong>Outra tecla</strong>, <strong>Mouse</strong> ou <strong>Nada</strong>.</li>
     <li>Em <strong>Onde</strong>, escolha <strong>Em todo lugar</strong> ou <strong>Só em um app</strong>.</li>
   </ol>
-  <p>O remap vale para uma tecla por vez: combinações não têm remap. <strong>Usar remaps</strong> liga e desliga todos.</p>
+  <p>O remap vale para uma tecla por vez: combinações não têm remap. <strong>Usar remaps</strong> liga e desliga todos. Uma hotkey na tecla remapeada deixa de disparar, e o app avisa.</p>
   <p>Para mudar a ordem da lista, arraste um remap ou aperte <kbd>Alt</kbd><span class="k">+</span><kbd>↑</kbd> e <kbd>Alt</kbd><span class="k">+</span><kbd>↓</kbd> nele.</p>
 </section>
 
@@ -1211,7 +1212,7 @@ code{font:.88em var(--font-mono);padding:.1em .35em;border-radius:5px;background
     <table class="tab">
       <thead><tr><th scope="col">No menu</th><th scope="col">Na lista</th></tr></thead>
       <tbody>
-        <tr><td><strong>Click</strong></td><td><strong>Left Click</strong>, <strong>Right Click</strong>, <strong>Double Click</strong>, <strong>Triple Click</strong> e outros</td></tr>
+        <tr><td><strong>Click</strong> e <strong>Cursor</strong></td><td><strong>Left Click</strong>, <strong>Right Click</strong>, <strong>Double Click</strong>, <strong>Triple Click</strong> e outros</td></tr>
         <tr><td><strong>Key</strong></td><td><strong>Keystroke</strong>, <strong>Hold Key</strong>, <strong>Key Down</strong> e <strong>Key Up</strong></td></tr>
         <tr><td><strong>Text</strong></td><td><strong>Send Text</strong></td></tr>
         <tr><td><strong>Scroll</strong></td><td><strong>Scroll Up</strong> e <strong>Scroll Down</strong></td></tr>
@@ -1228,14 +1229,14 @@ code{font:.88em var(--font-mono);padding:.1em .35em;border-radius:5px;background
   <table class="tab tab-prob">
     <thead><tr><th scope="col">O que acontece</th><th scope="col">O que fazer</th></tr></thead>
     <tbody>
-      <tr><td>A hotkey de uma macro não dispara</td><td>Confira na barra de status se os atalhos estão ativados (<kbd>Pause</kbd> alterna), se a janela-alvo da macro está na frente e se o Clicker está fechado.</td></tr>
+      <tr><td>A hotkey de uma macro não dispara</td><td>Confira se os atalhos estão ativados, na barra de status (<kbd>Pause</kbd> alterna), se a janela-alvo da macro está aberta e na frente, se nenhum remap usa a tecla e se o Clicker está fechado.</td></tr>
       <tr><td>Aviso de que a tecla “já é usada”</td><td>Duas macros, ou uma macro e o app, usam a mesma tecla. Mude uma delas, na macro ou em <strong>Hotkeys</strong>.</td></tr>
       <tr><td>Janela-alvo não encontrada</td><td>Abra a janela antes de rodar, ou confira a <strong>Janela-alvo</strong> da macro.</td></tr>
-      <tr><td>Os passos do navegador não funcionam</td><td>Com <strong>Extensão desconectada</strong> na barra de status, clique nela e siga os passos. Com <strong>Extensão desatualizada</strong>, recarregue a extensão em <code>chrome://extensions</code>.</td></tr>
+      <tr><td>Os passos do navegador não funcionam</td><td>Com <strong>Extensão desconectada</strong> na barra de status, abra o navegador e clique no ícone da extensão. Sem ela instalada, clique no aviso e siga os passos. Com <strong>Extensão desatualizada</strong>, clique no aviso: ele mostra a pasta certa. Numa página já aberta, aperte <kbd>F5</kbd>.</td></tr>
       <tr><td>O Wait Text não lê nada</td><td>Falta a leitura de texto do Windows: <strong>Configurações</strong> › <strong>Screen Text</strong> › <strong>Instalar</strong>.</td></tr>
       <tr><td>O Wait Image dá timeout</td><td>A tela mudou: capture a imagem de novo e confira a região de pesquisa.</td></tr>
       <tr><td>Os cliques não chegam a uma janela</td><td>Ela roda como administrador. Ligue <strong>Executar como administrador</strong>, em <strong>Configurações</strong> › <strong>Geral</strong>.</td></tr>
-      <tr><td>O Send Text parou no meio</td><td>A janela que recebia o texto saiu da frente. Deixe-a na frente até o fim.</td></tr>
+      <tr><td>O Send Text parou no meio</td><td>A janela que recebia o texto saiu da frente, ou outro programa está usando o clipboard. O <strong>Run Report</strong> diz qual.</td></tr>
       <tr><td>Uma automação não rodou</td><td>Veja a <strong>Atividade</strong> dela: o disparo é pulado quando outra macro está rodando, ou logo depois de uma mudança na macro aberta, antes de ela ser salva.</td></tr>
       <tr><td>A macro clica no lugar errado depois que a janela mudou de lugar</td><td>Defina a <strong>Janela-alvo</strong> da macro e ligue <strong>Coordenadas relativas</strong>. Para marcar um ponto de novo, use <strong>Escolher na tela</strong>, no botão direito do passo.</td></tr>
       <tr><td>Fechei a janela e o app continua aberto</td><td>O X esconde o app na bandeja. Para sair, use o ícone da bandeja.</td></tr>
@@ -1255,7 +1256,7 @@ code{font:.88em var(--font-mono);padding:.1em .35em;border-radius:5px;background
 <footer class="foot">
   <svg class="logo" aria-hidden="true"><use href="#marca"/></svg>
   <div>
-    <p class="footer-note"><b>Manual do TrueReplayer 3</b> · versão 3.5.0 · dezembro de 2026. Passos, condições, tokens e teclas aparecem em inglês, como no app.</p>
+    <p class="footer-note"><b>Manual do TrueReplayer 3</b> · versão 3.6.0 · dezembro de 2026. Passos, condições, tokens e teclas aparecem em inglês, como no app.</p>
     <p>Quem tinha o TrueReplayer 2 recebeu o 3 pela atualização · <a href="https://github.com/fatalihue/TrueReplayer-releases/releases/latest">Baixar o TrueReplayer 3</a></p>
   </div>
 </footer>
